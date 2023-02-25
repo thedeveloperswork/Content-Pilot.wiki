@@ -12,8 +12,10 @@ The release branch is used to prepare the code for a new release. It is created 
 4. Snapshot Branch
 The snapshot branch is used to create a copy of the codebase at a specific point in time. This branch is useful for creating a backup or creating a branch to work on experimental features without affecting the main codebase.
 
-5. Issue-Specific Branch
+5. Issue-Specific/Feature Branch
 Issue-specific branches are created to work on a specific issue or bug. This branch is created from the development branch, and it is merged back into the development branch once the issue has been resolved.
 
 Conclusion
 Using branches in GitHub can help manage development work and make it easier to collaborate with other developers. By understanding the different types of branches and branching strategies, we choose the best approach for this project and ensure that the code is always in a stable state.
+
+WorkFlow => feature/issue -> development -> release -> master -> snapshot
